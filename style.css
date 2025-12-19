@@ -1,0 +1,20 @@
+body::before {
+  display: block;
+  content: "";
+  height: 20px;
+  background: linear-gradient(to right, black, rgb(13, 13, 84));
+}
+@media (min-width: 768px) {
+  .news-input {
+    width: 50%;
+  }
+}
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
